@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Uploads (user data)
+backend/uploads/
+
+# Debug / temp scripts
+backend/debug_*.py
+backend/fix_*.py
+backend/check_*.py
+backend/reprocess_*.py
+
+# Byte-compiled
+*.pyc
+
+# Node
+node_modules/
+.next/
+out/
+.npm/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Model cache (large files downloaded by sentence-transformers)
+backend/.cache/
+~/.cache/huggingface/
+
+# Misc
+*.png
+!frontend/public/**/*.png

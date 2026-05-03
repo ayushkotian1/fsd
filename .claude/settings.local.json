@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import sys; sys.path.insert\\(0, '.'\\); from database import supabase; print\\('DB OK'\\)\")",
+      "Bash(python -c \"import sys; sys.path.insert\\(0, '.'\\); import main; print\\('Server imports OK'\\)\")",
+      "Bash(python -W ignore -c ' *)",
+      "Bash(python -m pip show sentence-transformers huggingface_hub)",
+      "Bash(python -m pip install \"sentence-transformers>=3.0.0\" --quiet)",
+      "Bash(where tesseract *)",
+      "Read(//c/Program Files/**)",
+      "Read(//c//**)"
+    ]
+  }
+}

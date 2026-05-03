@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Set-Location \"d:\\\\fsd\\\\backend\"; .\\\\venv\\\\Scripts\\\\python.exe -m pip install \"supabase>=2.7.0\" --quiet; Write-Host \"Exit: $LASTEXITCODE\")",
+      "PowerShell(Set-Location \"d:\\\\fsd\\\\backend\"; .\\\\venv\\\\Scripts\\\\python.exe -m pip install \"websockets>=13.0\" --quiet; Write-Host \"Exit: $LASTEXITCODE\")"
+    ]
+  }
+}
